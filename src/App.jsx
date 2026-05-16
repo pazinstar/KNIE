@@ -68,8 +68,11 @@ function Hero() {
             A NATIONAL MOVEMENT · EST. 2026
           </motion.div>
           <motion.h1 initial="hidden" animate="visible" variants={fadeUp} custom={1}>
-            Kenya will experience <span className="underline red">transformation</span> through <span className="gradient">innovation</span> & entrepreneurship.
+            Kenya National <span className="underline red">Innovation</span> & <span className="gradient">Entrepreneurship</span>
           </motion.h1>
+          <motion.p className="hero-tagline" initial="hidden" animate="visible" variants={fadeUp} custom={1.5} style={{fontSize:'1.25rem',fontWeight:600,color:'#444',margin:'0.5rem 0 1rem'}}>
+            Kenya will experience transformation through innovation & entrepreneurship.
+          </motion.p>
           <motion.p className="lead" initial="hidden" animate="visible" variants={fadeUp} custom={2}>
             KNIE is the Kenya National Innovation & Entrepreneurship Movement — uniting founders, students, investors and changemakers to raise <strong>one million Kenyan entrepreneurs</strong> and transform our economy from within.
           </motion.p>
